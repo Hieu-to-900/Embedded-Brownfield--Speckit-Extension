@@ -1,0 +1,23 @@
+schema_version: "1.0"
+
+extension:
+  id: embedded-brownfield
+  name: "Embedded Brownfield SDLC Copilot"
+  version: "0.1.0"
+  description: "Brownfield-aware analysis phase for embedded software changes: produces analysis.md capturing AS-IS context (modules, files, dependencies, assumptions, unknowns) before specification."
+  author: embedded-brownfield-copilot-kit
+  license: MIT
+
+requires:
+  speckit_version: ">=0.2.0"
+
+provides:
+  commands:
+    - name: speckit.embedded-brownfield.analyze
+      file: commands/speckit.embedded-brownfield.analyze.md
+      description: "Analyze the existing codebase against a ticket and produce analysis.md before specification"
+
+tags:
+  - "embedded"
+  - "brownfield"
+  - "analysis"
